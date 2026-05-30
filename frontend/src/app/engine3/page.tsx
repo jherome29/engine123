@@ -233,7 +233,7 @@ function parsePastedTeam(text: string, maxSlots: number): string[] {
 /* ── Battle-side team input ─────────────────────────────── */
 function TeamInput({
   label, battlerName, onBattlerChange, slots, onSlotChange, accentColor, onRandomize,
-  onLoadSaved, showCsvUpload,
+  onLoadSaved, showCsvUpload, pkMap,
 }: {
   readonly label: string;
   readonly battlerName: string;
