@@ -1,0 +1,70 @@
+# ── Claude & AI tooling ─────────────────────────────────────
+.claude/
+.agents/
+.playwright-mcp/
+
+# ── Next.js ──────────────────────────────────────────────────
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/node_modules/
+frontend/.env
+frontend/.env.local
+frontend/.env.*.local
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/.pnp
+frontend/.pnp.js
+
+# ── Python ───────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+backend/__pycache__/
+backend/*.pyc
+backend/.env
+backend/venv/
+backend/env/
+backend/.venv/
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── SQLite DB (optional — remove if you want DB in repo) ─────
+# backend/pokeday2.db
+
+# ── Environment / secrets ────────────────────────────────────
+.env
+.env.local
+.env.production
+*.env
+secrets.json
+
+# ── OS ───────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDE ──────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.suo
+*.user
+*.swp
+*.swo
+*~
+
+# ── Logs ─────────────────────────────────────────────────────
+*.log
+logs/
+
+# ── Screenshots / temp ───────────────────────────────────────
+screenshots/
+*.png
+*.jpg
+*.jpeg

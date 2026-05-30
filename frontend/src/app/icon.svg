@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <!-- top half red -->
+  <path d="M2,16 A14,14 0 0,1 30,16 Z" fill="#EF4444"/>
+  <!-- bottom half white -->
+  <path d="M2,16 A14,14 0 0,0 30,16 Z" fill="#ffffff"/>
+  <!-- outer ring -->
+  <circle cx="16" cy="16" r="14" fill="none" stroke="#111111" stroke-width="2"/>
+  <!-- center band -->
+  <rect x="2" y="14.5" width="28" height="3" fill="#111111"/>
+  <!-- button outer -->
+  <circle cx="16" cy="16" r="5" fill="#111111"/>
+  <!-- button inner -->
+  <circle cx="16" cy="16" r="3.2" fill="#ffffff"/>
+  <!-- button shine -->
+  <circle cx="14.8" cy="14.8" r="0.9" fill="#eeeeee" opacity="0.7"/>
+</svg>
